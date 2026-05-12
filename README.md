@@ -14,3 +14,10 @@ Juan Tirado
 - **Base de datos:** MySQL / PostgreSQL
 ## 📌 Estado actual
 En construcción 🚧
+## Uso de ramas en GitHub
+
+Las ramas en GitHub permiten trabajar en diferentes partes del proyecto sin afectar la versión principal. Sirven para desarrollar nuevas funciones, corregir errores o realizar pruebas de manera organizada y segura.
+
+En el proyecto ParkGrid utilizaremos las ramas para que cada integrante pueda trabajar en una funcionalidad diferente, como la creación de parqueaderos, eliminación de registros o mejoras de la interfaz, sin generar conflictos con el trabajo de los demás.
+
+Cuando una funcionalidad esté terminada y probada, los cambios se unirán a la rama principal del proyecto
