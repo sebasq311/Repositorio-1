@@ -6,7 +6,7 @@ nombre_proyecto = "ParkGrid"
 
 descripcion = "Aplicación desarrollada para crear, administrar y eliminar parqueaderos dentro del sistema de manera rápida y organizada."
 
-tecnologias = ["Python", "MySQL", "HTML", "CSS"]
+tecnologias = ["Python", "MySQL", "HTML", "CSS",'yo']
 
 integrantes = [
     "Sebastian Restrepo Quijano"
